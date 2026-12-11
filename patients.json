@@ -30,7 +30,7 @@
           "preferredLanguage": "English"
         },
         "observations": [
-          { "code": "BP", "value": 118, "unit": "mmHg" },
+          { "code": "BP", "value": 118, "unit": "mmHg" }
         ],
         "allergies": []
       }
