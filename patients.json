@@ -1,3 +1,4 @@
+
 {
   "clinic": {
     "name": "Riverside",
@@ -15,7 +16,23 @@
         "observations": [
           { "code": "HR", "value": 118, "unit": "bpm" },
           { "code": "TEMP", "value": 39.1, "unit": "°C" }
-        ]
+        ],
+        "allergies": ["penicillin", "latex"]
+      },
+      {
+        "id": "P-102",
+        "status": "stable",
+        "name": "Daniel Carter",
+        "ward": "General Medicine",
+        "condition": "Mild dehydration",
+        "contact": {
+          "phone": "555-0186",
+          "preferredLanguage": "English"
+        },
+        "observations": [
+          { "code": "BP", "value": 118, "unit": "mmHg" }
+        ],
+        "allergies": []
       }
     ]
   }
