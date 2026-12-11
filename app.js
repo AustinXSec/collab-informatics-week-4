@@ -15,8 +15,12 @@ async function loadPatients() {
   try {
     // TODO 3 — Fetch the JSON file and check the HTTP result.
     //Request "patients.json" with fetch() and await the response.
-     If response.ok is false, throw new Error("Request failed: " + response.status)
-    const response = await fetch("patients.json"); // replace null with your fetch() call
+    const response = await fetch("patients.json");
+    if (!response.ok) {
+      throw new Error("Request failed: " + response.status)
+    }
+
+ // replace null with your fetch() call
 
     // TODO 4 — Turn the JSON text into JavaScript data.
     //   We read the raw text first so that a syntax error gets its own message.
@@ -69,7 +73,7 @@ function createPatientCard(patient) {
   //   Use optional chaining (?.) so a patient with no contact does not crash the page,
   //   and ?? to show "Not recorded" when the value is missing:
   //   patient.contact?.preferredLanguage ?? "Not recorded"
-  const language = patient.contact?.preferredLanguage ?? "Not recorded".;
+  const language = patient.contact?.preferredLanguage ?? "Not recorded";
   card.querySelector(".patient-language").textContent = "Preferred language: " + language;
 
   // Provided: an array of strings joined into one line.
