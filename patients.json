@@ -1,12 +1,12 @@
 
 {
   "clinic": {
-    "name": "<b>Injected</b>",
+    "name": "Riverside",
     "patients": [
       {
         "id": "P-101",
         "status": "critical",
-        "name": "Amina Noor",
+        "name": "<b>Injected</b>",
         "ward": "Emergency",
         "condition": "Sepsis & dehydration",
         "contact": {
